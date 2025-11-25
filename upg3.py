@@ -1,0 +1,11 @@
+NK = input("N och K? ")
+NK.split()
+int(NK)
+positioner = input("Trädens positioner? ")
+positioner.split()
+int(positioner)
+vikter = input("Trädens vikt? ")
+vikter.split()
+int(vikter)
+
+print("Jag kunde inte den här häller")
